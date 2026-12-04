@@ -1,5 +1,5 @@
 (function(){
 // admin
 var greeting = 'hey';
-console.log(greeting);
+console.log('branch', greeting);
 })();
