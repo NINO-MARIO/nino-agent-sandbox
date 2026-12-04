@@ -1,5 +1,5 @@
 (function(){
 // admin
-var greeting = 'hey';
+var greeting = 'yo';
 console.log(greeting);
 })();
