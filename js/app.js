@@ -1,4 +1,4 @@
 (function(){
-var greeting = 'hello';
+var greeting = 'hey';
 console.log(greeting);
 })();
